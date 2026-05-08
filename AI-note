@@ -1,0 +1,50 @@
+AI is branchof computer science that deals with the creation of intelligent agents and systems that can reason learn and act autonomously.
+AI has to do with the theory and methods to build machines that think and act like humans.
+
+ML is subfield of AI, it is a program or system that trains a model from input data the trained model can make useful predections from new never-before seen data drawn from the same one used to train the model
+ML gives the computer the ability to learn without explict programming.
+
+Two types of ML models:
+1. Supervised(Labeled data)
+2. Unsupervised(Unlabeled data)
+
+DeepLearning is type of Machine learning it will have neural networks allowing them to process more complex patterns than machine learning.
+It is semi-supervised learning 
+Small data as labelled and large data as unlabeled 
+
+Gen-AI is subset of deeplearning, which means it uses artificial neural networks can process.
+Large language models are also a subset of deep learning.
+Gen-AI is a type of Artificial Intelligence that creates new content based on what it has learned from existing content
+
+ML or deeplearning models uses two models
+1. Discriminative Model
+It is used to classify or predict labels for data points.
+These are typically trained on the data set of labeled data points and they learn the relationship between the features of the data points and the labels
+
+2. Generative model
+It generates new data instances based on a learned probability distribution of eisting data generative model generates new contents.
+===================================================================================================================================================================
+LLMs
+LLMs are a subset of Deep Learning.
+LLMs refer to large, general-purpose language models that can be pre-trained and then fine-tuned for specific purposes.
+
+Prompt Design:
+Is the process of creating a prompt that is tailored to the specific task that the system is being asked to perform.
+Promt Engineering:
+Is the process of creating a prompt that is designed to improve performance.
+
+Three kinds of LLMs
+1. Generic language: Predict the next word based on the language in the training data
+2. Instruction tuned: Trained to predict a response to the instructions given in the input.
+3. Dialog tuned: Trained to predict based on response.
+
+===============================================================================================================================================================
+Responsible AI:
+7 Principles
+1. AI should be socially benificial.
+2. AI should avoid creating or reinforcing unfair bias.
+3. AI should be built and tested for safety.
+4. AI should be accountable to pepole.
+5. AI should incorporate privacy design principles.
+6. AI should uphold high standards of scientific excellence.
+7. AI should be made available for uses that accord with these principles.B
